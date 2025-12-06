@@ -21,11 +21,17 @@ Analyzing sales performance
 Improving business decision-making through insights
 
 🧰 3. Tools Used
+
 Tool	Purpose
+
 🐍 Python	Main programming language
+
 📊 Pandas	Data cleaning & manipulation
+
 📈 Matplotlib & Seaborn	Data visualization
+
 📘 Jupyter Notebook	Running analysis interactively
+
 📉 4. Analysis
 
 The analysis includes:
